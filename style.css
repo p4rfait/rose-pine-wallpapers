@@ -2,32 +2,31 @@
 
 :root {
   color-scheme: light dark;
-  --bg-color: light-dark(#fbf1c7, #282828);
-  --fg-color: light-dark(#3c3836, #ebdbb2);
+  --bg-color: light-dark(#faf4ed, #191724);
+  --fg-color: light-dark(#464261, #e0def4);
 
-  --bg-color-reverse: light-dark(#3c3836, #ebdbb2);
-  --fg-color-reverse: light-dark(#fbf1c7, #282828);
+  --bg-color-reverse: light-dark(#464261, #e0def4);
+  --fg-color-reverse: light-dark(#faf4ed, #191724);
 
-  --bg-color-3: light-dark(#bdae93, #665c54);
-  --bg-color-3-switch: light-dark(#665c54, #bdae93);
-  --bg-color-hard: light-dark(#f9f5d7, #1d2021);
-  --gray: light-dark(#7c6f64, #a89984);
+  --bg-color-3: light-dark(#fffaf3, #1f1d2e);
+  --bg-color-3-switch: light-dark(#1f1d2e, #908caa);
+  --bg-color-hard: light-dark(#f4ede8, #21202e);
+  --bg-overlay: light-dark(#f2e9e1, #26233a);
+  --gray: light-dark(#9893a5, #6e6a86);
 
-  --orange: #d65d0e;
-  --red: #cc241d;
-  --green: #98971a;
-  --yellow: #d79921;
-  --blue: #458588;
-  --purple: #b16286;
-  --aqua: #689d6a;
+  --love: light-dark(#b4637a, #eb6f92);
+  --gold: light-dark(#ea9d34, #f6c177);
+  --rose: light-dark(#d7827e, #ebbcba);
+  --pine: light-dark(#286983, #31748f);
+  --foam: light-dark(#56949f, #9ccfd8);
+  --iris: light-dark(#907aa9, #c4a7e7);
 
-  --orange-dim: light-dark(#af3a03, #fe8019);
-  --red-dim: light-dark(#9d0006, #fb4934);
-  --green-dim: light-dark(#79740e, #b8bb26);
-  --yellow-dim: light-dark(#b57614, #fabd2f);
-  --blue-dim: light-dark(#076678, #83a598);
-  --purple-dim: light-dark(#8f3f71, #d3869d);
-  --aqua-dim: light-dark(#427b58, #8ec07c);
+  --love-dim: light-dark(#eb6f92, #b4637a);
+  --gold-dim: light-dark(#f6c177, #ea9d34);
+  --rose-dim: light-dark(#ebbcba, #d7827e);
+  --pine-dim: light-dark(#31748f, #286983);
+  --foam-dim: light-dark(#9ccfd8, #56949f);
+  --iris-dim: light-dark(#c4a7e7, #907aa9);
 }
 
 body {
@@ -50,28 +49,32 @@ h1,
 h2 {
   background-color: var(--bg-color-reverse);
   color: var(--fg-color-reverse);
+  border-radius: 1.5rem;
   text-align: center;
   text-decoration: none;
 }
 
-.s1, .s2, .s3, .s4, .s5, .s6, .s7 {
+.s1, .s2, .s3, .s4, .s5, .s6 {
   transition: background 0.7s ease-in-out;
   margin-bottom: 0;
   &:hover { background-color: var(--dim-color); }
 }
 
-.s1 { background-color: var(--orange); --dim-color: var(--orange-dim); }
-.s2 { background-color: var(--red); --dim-color: var(--red-dim); }
-.s3 { background-color: var(--green); --dim-color: var(--green-dim); }
-.s4 { background-color: var(--yellow); --dim-color: var(--yellow-dim); }
-.s5 { background-color: var(--blue); --dim-color: var(--blue-dim); }
-.s6 { background-color: var(--purple); --dim-color: var(--purple-dim); }
-.s7 { background-color: var(--aqua); --dim-color: var(--aqua-dim); }
+.s1 { background-color: var(--love); --dim-color: var(--love-dim); border-color: var(--love-dim) }
+.s2 { background-color: var(--gold); --dim-color: var(--gold-dim); border-color: var(--gold-dim) }
+.s3 { background-color: var(--rose); --dim-color: var(--rose-dim); border-color: var(--rose-dim) }
+.s4 { background-color: var(--pine); --dim-color: var(--pine-dim); border-color: var(--pine-dim) }
+.s5 { background-color: var(--foam); --dim-color: var(--foam-dim); border-color: var(--foam-dim) }
+.s6 { background-color: var(--iris); --dim-color: var(--iris-dim); border-color: var(--iris-dim) }
 
 .c {
   padding: 1em;
   background-color: var(--bg-color-3);
   text-align: center;
+  border-style: solid;
+  border-color: var(--bg-overlay);
+  border-width: thin;
+  border-radius: 1.5rem;
 }
 
 img {
@@ -113,6 +116,7 @@ img:hover {
   font-size: 16px;
   font-weight: 900;
   margin: 4px 2px;
+  border-radius: 1.5rem;
 
   &.selected {
     background-color: var(--bg-color);
@@ -153,6 +157,7 @@ img:hover {
   height: 2.5rem;
   width: 2.5rem;
   font-size: 1.5rem;
+  border-radius: 1.5rem;
 
   & i {
     color: var(--fg-color-reverse);
